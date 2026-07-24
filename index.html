@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    
+    <title>Prompt Generator</title>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Prompt Generator</h1>
+        <form action="/ai" method="POST">
+            <textarea
+                name="prompt"
+                placeholder="Write your prompt here..."
+                required
+            ></textarea>
+            <br>
+            <button type="submit">Generate AI Response</button>
+        </form>
+
+        <div class="result">
+            <h3>Response:</h3>Result.....
+        </div>
+    </div>
+
+</body>
+</html>
